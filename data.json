@@ -197,20 +197,12 @@
   ],
   "certificates": [
     {
-      "id": "certificates-retiring-2026-04-30-amazon-eks-primer-portugu-s",
+      "id": "certificates-getting-into-the-serverless-mindset-portugu-s",
       "title": "AWS Training & Certification",
       "issuer": "Certificado",
       "workload": "",
       "issuedAt": "",
-      "fileUrl": "certificates/[RETIRING - 2026-04-30] Amazon EKS Primer (Português).pdf"
-    },
-    {
-      "id": "certificates-introduction-to-containers-portugu-s",
-      "title": "AWS Training & Certification",
-      "issuer": "Certificado",
-      "workload": "",
-      "issuedAt": "",
-      "fileUrl": "certificates/Introduction to Containers ( Português).pdf"
+      "fileUrl": "certificates/Getting into the Serverless Mindset (Português).pdf"
     },
     {
       "id": "certificates-retiring-2026-04-30-deep-dive-on-container-security-portugu-s",
@@ -221,12 +213,12 @@
       "fileUrl": "certificates/[RETIRING - 2026-04-30] Deep Dive on Container Security (Português).pdf"
     },
     {
-      "id": "certificates-getting-into-the-serverless-mindset-portugu-s",
+      "id": "certificates-introduction-to-containers-portugu-s",
       "title": "AWS Training & Certification",
       "issuer": "Certificado",
       "workload": "",
       "issuedAt": "",
-      "fileUrl": "certificates/Getting into the Serverless Mindset (Português).pdf"
+      "fileUrl": "certificates/Introduction to Containers ( Português).pdf"
     },
     {
       "id": "certificates-introduction-to-serverless-development-portugu-s",
@@ -243,6 +235,14 @@
       "workload": "",
       "issuedAt": "",
       "fileUrl": "certificates/AWS Lambda Foundations ( Português).pdf"
+    },
+    {
+      "id": "certificates-retiring-2026-04-30-amazon-eks-primer-portugu-s",
+      "title": "AWS Training & Certification",
+      "issuer": "Certificado",
+      "workload": "",
+      "issuedAt": "",
+      "fileUrl": "certificates/[RETIRING - 2026-04-30] Amazon EKS Primer (Português).pdf"
     },
     {
       "id": "certificates-fundamentos-de-eletricidade",
@@ -309,6 +309,6 @@
       "fileUrl": "certificates/CertificadoWord.pdf"
     }
   ],
-  "lastSync": "2026-11-16T14:58:35.189543+00:00",
-  "lastCertificatesSync": "2026-11-16T14:58:35.189562+00:00"
+  "lastSync": "2026-11-30T18:31:33.912147+00:00",
+  "lastCertificatesSync": "2026-11-30T18:31:33.912166+00:00"
 }
