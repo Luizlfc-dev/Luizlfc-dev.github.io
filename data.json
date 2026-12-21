@@ -197,28 +197,12 @@
   ],
   "certificates": [
     {
-      "id": "certificates-getting-into-the-serverless-mindset-portugu-s",
+      "id": "certificates-retiring-2026-04-30-amazon-eks-primer-portugu-s",
       "title": "AWS Training & Certification",
       "issuer": "Certificado",
       "workload": "",
       "issuedAt": "",
-      "fileUrl": "certificates/Getting into the Serverless Mindset (Português).pdf"
-    },
-    {
-      "id": "certificates-retiring-2026-04-30-deep-dive-on-container-security-portugu-s",
-      "title": "AWS Training & Certification",
-      "issuer": "Certificado",
-      "workload": "",
-      "issuedAt": "",
-      "fileUrl": "certificates/[RETIRING - 2026-04-30] Deep Dive on Container Security (Português).pdf"
-    },
-    {
-      "id": "certificates-introduction-to-containers-portugu-s",
-      "title": "AWS Training & Certification",
-      "issuer": "Certificado",
-      "workload": "",
-      "issuedAt": "",
-      "fileUrl": "certificates/Introduction to Containers ( Português).pdf"
+      "fileUrl": "certificates/[RETIRING - 2026-04-30] Amazon EKS Primer (Português).pdf"
     },
     {
       "id": "certificates-introduction-to-serverless-development-portugu-s",
@@ -229,6 +213,14 @@
       "fileUrl": "certificates/Introduction to Serverless Development (Português).pdf"
     },
     {
+      "id": "certificates-retiring-2026-04-30-deep-dive-on-container-security-portugu-s",
+      "title": "AWS Training & Certification",
+      "issuer": "Certificado",
+      "workload": "",
+      "issuedAt": "",
+      "fileUrl": "certificates/[RETIRING - 2026-04-30] Deep Dive on Container Security (Português).pdf"
+    },
+    {
       "id": "certificates-aws-lambda-foundations-portugu-s",
       "title": "AWS Training & Certification",
       "issuer": "Certificado",
@@ -237,12 +229,20 @@
       "fileUrl": "certificates/AWS Lambda Foundations ( Português).pdf"
     },
     {
-      "id": "certificates-retiring-2026-04-30-amazon-eks-primer-portugu-s",
+      "id": "certificates-introduction-to-containers-portugu-s",
       "title": "AWS Training & Certification",
       "issuer": "Certificado",
       "workload": "",
       "issuedAt": "",
-      "fileUrl": "certificates/[RETIRING - 2026-04-30] Amazon EKS Primer (Português).pdf"
+      "fileUrl": "certificates/Introduction to Containers ( Português).pdf"
+    },
+    {
+      "id": "certificates-getting-into-the-serverless-mindset-portugu-s",
+      "title": "AWS Training & Certification",
+      "issuer": "Certificado",
+      "workload": "",
+      "issuedAt": "",
+      "fileUrl": "certificates/Getting into the Serverless Mindset (Português).pdf"
     },
     {
       "id": "certificates-fundamentos-de-eletricidade",
@@ -309,6 +309,6 @@
       "fileUrl": "certificates/CertificadoWord.pdf"
     }
   ],
-  "lastSync": "2026-12-15T00:44:47.795386+00:00",
-  "lastCertificatesSync": "2026-12-15T00:44:47.795411+00:00"
+  "lastSync": "2026-12-21T14:25:51.803142+00:00",
+  "lastCertificatesSync": "2026-12-21T14:25:51.803163+00:00"
 }
